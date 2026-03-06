@@ -1,0 +1,175 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0f172a;
+color:white;
+position:fixed;
+width:100%;
+top:0;
+}
+
+.nav-container{
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+}
+
+.menu{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+}
+
+.menu a:hover{
+color:#14b8a6;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#64748b,#134e4a,#f8fafc);
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.btn{
+background:#facc15;
+padding:12px 20px;
+border-radius:25px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+display:inline-block;
+margin-top:15px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:1000px;
+margin:100px auto;
+padding:40px;
+background:linear-gradient(135deg,#9333ea,#1e3a8a,#d97706);
+border-radius:10px;
+color:white;
+}
+
+.about-container{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:200px;
+border-radius:10px;
+}
+
+/* SKILLS */
+
+.skills{
+max-width:1000px;
+margin:auto;
+padding:40px;
+background:linear-gradient(135deg,#06b6d4,#c026d3,#4338ca);
+border-radius:10px;
+color:white;
+}
+
+.skills-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.skill-card{
+background:linear-gradient(135deg,#22c55e,#7c3aed);
+padding:20px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:scale(1.05);
+}
+
+/* PROJECTS */
+
+.projects{
+max-width:1000px;
+margin:60px auto;
+padding:40px;
+background:linear-gradient(135deg,#f97316,#1e3a8a,#16a34a);
+border-radius:10px;
+color:white;
+}
+
+.projects-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.project-card{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+.contact{
+max-width:900px;
+margin:60px auto;
+padding:40px;
+background:black;
+color:white;
+text-align:center;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.social a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+
+.social a:hover{
+text-decoration:underline;
+}
